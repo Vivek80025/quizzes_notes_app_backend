@@ -12,9 +12,3 @@ This repository serves as the server-side engine for the Master Quiz platform, p
 - **Language:** Core/Advanced Java
 - **Security:** JWT (JSON Web Tokens) for secure API access
 - **Database:** MySQL (Relational Database Management)
-
-## ✨ Backend Features
-* **Quiz Evaluation Engine:** Developed automated logic to process quiz attempts and generate instant scorecards.
-* **JWT-Based Security:** Implemented secure REST APIs to ensure only authenticated users can access quizzes and notes.
-* **Data Persistence:** Optimized MySQL schema to efficiently manage subject-wise quizzes, user scores, and handwritten notes data.
-* **API Integration:** Designed clean RESTful endpoints to communicate seamlessly with the React frontend.
